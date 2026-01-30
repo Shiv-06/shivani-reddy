@@ -14,3 +14,6 @@ Python | SQL | PySpark | Databricks | Snowflake | dbt | Airflow | AWS | Delta La
 
 📫 Connect with me  
 LinkedIn: https://linkedin.com/in/YOUR-LINK
+
+📌 Featured Project:
+Databricks Lakehouse ETL: https://github.com/Shiv-06/databricks-lakehouse-etl
